@@ -7,135 +7,102 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="hero">
-      <nav class="nav">
-        <div class="brand">
-          <span class="brand__name">שיראל פלד</span>
-          <span class="brand__tagline">עיצוב פנים &amp; הום סטיילינג</span>
+    <main class="linktree">
+      <section class="profile">
+        <div class="profile__avatar" aria-hidden="true">שפ</div>
+        <h1>שיראל פלד</h1>
+        <p class="profile__subtitle">עיצוב פנים &amp; הום סטיילינג</p>
+        <p class="profile__headline">עיצוב חם, מזמין ומדויק לחיים שלכם.</p>
+        <div class="profile__chips">
+          <span>ליווי שיפוצים</span>
+          <span>הום סטיילינג</span>
+          <span>פגישות ייעוץ</span>
         </div>
-        <a class="nav__cta" href="#contact">דברו איתי</a>
-      </nav>
-      <div class="hero__content">
-        <p class="hero__label">עיצוב חם, מזמין ומדויק לחיים שלכם.</p>
-        <h1>לינק-טרי לעולם של בתים שמרגישים נכון.</h1>
-        <p class="hero__subtitle">
-          ריכזתי לכם כאן את כל מה שצריך כדי להתחיל פרויקט: השראות, שירותים,
-          פגישה ראשונית והדרך הכי קצרה לדבר איתי.
+      </section>
+
+      <section id="links" class="links">
+        <a class="link-card" href="#">
+          <span>לתיק עבודות נבחר</span>
+          <strong>פרויקטים אחרונים</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>הצצה לסטיילינג יומיומי</span>
+          <strong>אינסטגרם</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>אוספי צבעים וטקסטורות</span>
+          <strong>פינטרסט</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>בואו נדבר על פרויקט חדש</span>
+          <strong>פגישת היכרות</strong>
+        </a>
+        <a class="link-card link-card--highlight" href="#contact">
+          <span>פתיחת תהליך עיצוב אישי</span>
+          <strong>השאירו פרטים</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>מדריך קצר להתחלה חכמה</span>
+          <strong>הורדת צ'ק ליסט</strong>
+        </a>
+      </section>
+
+      <section id="about" class="about">
+        <h2>נעים להכיר</h2>
+        <p>
+          אני מלווה משפחות וזוגות בתהליכי עיצוב פנים והום סטיילינג עם דגש על
+          חום, נוחות ופונקציונליות. המטרה שלי היא להפוך את החלומות שלכם לבית
+          שנעים לחיות בו כל יום.
         </p>
-        <div class="hero__actions">
-          <a class="button button--primary" href="#links">לכל הקישורים</a>
-          <a class="button button--ghost" href="#contact">להשארת פרטים</a>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section id="links" class="section links">
-        <div class="section__intro">
-          <h2>הקישורים המרכזיים שלי</h2>
-          <p>כל מה שצריך במקום אחד – ממש כמו לינק-טרי אישי ומזמין.</p>
-        </div>
-        <div class="links__grid">
-          <a class="link-card" href="#">
-            <span>לתיק עבודות נבחר</span>
-            <strong>פרויקטים אחרונים</strong>
-          </a>
-          <a class="link-card" href="#">
-            <span>קחו השראה מהבית</span>
-            <strong>פינטרסט &amp; אינסטגרם</strong>
-          </a>
-          <a class="link-card" href="#">
-            <span>בואו נדבר על פרויקט חדש</span>
-            <strong>פגישת היכרות</strong>
-          </a>
-          <a class="link-card" href="#">
-            <span>הורדת מדריך קצר</span>
-            <strong>איך מתחילים נכון?</strong>
-          </a>
-        </div>
       </section>
 
-      <section id="about" class="section about">
-        <div>
-          <h2>נעים להכיר, שיראל פלד</h2>
-          <p>
-            אני חיה ונושמת עיצוב פנים והום סטיילינג. בכל פרויקט אני מקשיבה לחלום
-            שלכם, מתרגמת אותו לשפה עיצובית חמה ומדויקת, ומלווה אתכם בתהליך רגוע
-            עד לבית שמרגיש באמת שלכם.
-          </p>
-          <div class="about__highlights">
-            <div>
-              <h3>חוויה נעימה</h3>
-              <p>ליווי אישי ותהליך ברור שמעניק ביטחון בכל שלב.</p>
-            </div>
-            <div>
-              <h3>בחירות חמות</h3>
-              <p>פלטת צבעים מזמינה, טקסטורות טבעיות וחומרים איכותיים.</p>
-            </div>
-            <div>
-              <h3>דיוק בפרטים</h3>
-              <p>הכל משתלב יחד ליצירת בית הרמוני ומלא אופי.</p>
-            </div>
-          </div>
-        </div>
-        <div class="about__card">
-          <h3>מה תקבלו בתהליך?</h3>
-          <ul>
-            <li>אפיון צרכים, סגנון ותקציב.</li>
-            <li>קונספט עיצובי וחלוקת חלל חכמה.</li>
-            <li>ליווי בבחירת ריהוט, חומרים ותאורה.</li>
-            <li>סטיילינג סופי ומסירת בית מוכן.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="section testimonials">
+      <section class="testimonials">
         <h2>לקוחות מספרים</h2>
         <div class="testimonials__grid">
           <blockquote>
-            <p>"התהליך היה רגוע ומקצועי, והבית יצא חם ומזמין בדיוק כמו שחלמנו."</p>
+            <p>"הבית קיבל אנרגיה חדשה, מדויקת ומזמינה."</p>
             <cite>נועה, רמת השרון</cite>
           </blockquote>
           <blockquote>
-            <p>"ליווי מלא סטייל ודיוק בפרטים. מומלץ מכל הלב."</p>
+            <p>"שיראל ליוותה אותנו ברוגע ובטעם מדויק."</p>
             <cite>איתי ולירון, גבעתיים</cite>
           </blockquote>
         </div>
       </section>
-    </main>
 
-    <footer id="contact" class="section contact">
-      <div>
-        <h2>בואו נדבר על הבית שלכם</h2>
-        <p>מוזמנים להשאיר פרטים ואחזור אליכם עם הצעה מסודרת.</p>
-      </div>
-      <form
-        class="contact__form"
-        action="mailto:your@email.com"
-        method="post"
-        enctype="text/plain"
-      >
-        <label>
-          שם מלא
-          <input type="text" name="name" placeholder="השם שלכם" required />
-        </label>
-        <label>
-          טלפון
-          <input type="tel" name="phone" placeholder="050-0000000" required />
-        </label>
-        <label>
-          אימייל
-          <input type="email" name="email" placeholder="name@email.com" required />
-        </label>
-        <label>
-          איך אוכל לעזור?
-          <textarea name="message" rows="4" placeholder="ספרו לי על הפרויקט"></textarea>
-        </label>
-        <p class="contact__note">
-          לאחר שתרשמו את כתובת האימייל שלכם בקוד, הפניות יישלחו ישירות לתיבה.
-        </p>
-        <button class="button button--primary" type="submit">שליחה</button>
-      </form>
-    </footer>
+      <section id="contact" class="contact">
+        <div>
+          <h2>בואו נדבר</h2>
+          <p>השאירו פרטים ואחזור אליכם עם הצעה מסודרת.</p>
+        </div>
+        <form
+          class="contact__form"
+          action="mailto:your@email.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label>
+            שם מלא
+            <input type="text" name="name" placeholder="השם שלכם" required />
+          </label>
+          <label>
+            טלפון
+            <input type="tel" name="phone" placeholder="050-0000000" required />
+          </label>
+          <label>
+            אימייל
+            <input type="email" name="email" placeholder="name@email.com" required />
+          </label>
+          <label>
+            איך אוכל לעזור?
+            <textarea name="message" rows="4" placeholder="ספרו לי על הפרויקט"></textarea>
+          </label>
+          <p class="contact__note">
+            החליפו את כתובת המייל בקוד כדי לקבל את הפניות ישירות לתיבה שלכם.
+          </p>
+          <button class="button button--primary" type="submit">שליחה</button>
+        </form>
+      </section>
+    </main>
   </body>
 </html>
