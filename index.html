@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>נעים להכיר – סטודיו לעיצוב פנים והום סטיילינג</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand__name">סק של שירה</span>
+          <span class="brand__tagline">עיצוב פנים &amp; הום סטיילינג</span>
+        </div>
+        <a class="nav__cta" href="#contact">לקביעת פגישה</a>
+      </nav>
+      <div class="hero__content">
+        <p class="hero__label">מאפיינת. מתכננת. מלבישה את הבית.</p>
+        <h1>בית שנראה מעוצב ומרגיש שלכם באמת.</h1>
+        <p class="hero__subtitle">
+          שירותי עיצוב פנים והום סטיילינג בהתאמה אישית – לדירות חדשות, שיפוצים
+          וריענון חללים קיימים.
+        </p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#services">לשירותים</a>
+          <a class="button button--ghost" href="#about">הסיפור שלי</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section about">
+        <div>
+          <h2>היי, אני שירה</h2>
+          <p>
+            אני חיה ונושמת עיצוב פנים והום סטיילינג. בכל פרויקט אני מקשיבה לחלום
+            שלכם, מתרגמת אותו לשפה עיצובית ברורה, ומלווה אתכם בתהליך שמרגיש נעים
+            ומדויק – מבחירת קונספט ועד לפרטים הקטנים שמרימים את הבית.
+          </p>
+          <div class="about__highlights">
+            <div>
+              <h3>תהליך בהיר</h3>
+              <p>מפת דרכים ברורה, החלטות מושכלות וחוויית עבודה רגועה.</p>
+            </div>
+            <div>
+              <h3>דיוק בפרטים</h3>
+              <p>בחירות חומרים, צבעים וטקסטיל שמרגישים כמו כפפה.</p>
+            </div>
+            <div>
+              <h3>בית שמתאים לכם</h3>
+              <p>עיצוב שמתחשב בהרגלים, בתקציב ובאופי שלכם.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about__card">
+          <h3>מה כולל השירות?</h3>
+          <ul>
+            <li>אפיון צרכים, סגנון ותקציב.</li>
+            <li>הצעת קונספט וחלוקת חלל.</li>
+            <li>ליווי בבחירת ריהוט, חומרים ותאורה.</li>
+            <li>סטיילינג סופי ומסירת בית מוכן.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="services" class="section services">
+        <h2>שירותים מומלצים</h2>
+        <div class="services__grid">
+          <article>
+            <h3>חבילת הום סטיילינג</h3>
+            <p>רענון חללים קיימים עם התאמת צבעים, טקסטיל ואקססוריז.</p>
+          </article>
+          <article>
+            <h3>ליווי שיפוץ מקיף</h3>
+            <p>תכנון, בחירות חומרים וליווי עד לפרט האחרון.</p>
+          </article>
+          <article>
+            <h3>פגישת ייעוץ ממוקדת</h3>
+            <p>שעתיים של מיקוד, סדר והמלצות פרקטיות להמשך.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section testimonials">
+        <h2>לקוחות מספרים</h2>
+        <div class="testimonials__grid">
+          <blockquote>
+            <p>
+              "שירה עזרה לנו לדייק את החלום שלנו. הבית מרגיש רגוע ומלא חיים."
+            </p>
+            <cite>נועה, רמת השרון</cite>
+          </blockquote>
+          <blockquote>
+            <p>"ליווי מקצועי ומלא סטייל. כל החלטה הייתה נכונה יותר בזכותה."</p>
+            <cite>איתי ולירון, גבעתיים</cite>
+          </blockquote>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="section contact">
+      <div>
+        <h2>בואו נדבר על הבית שלכם</h2>
+        <p>מוזמנים להשאיר פרטים ואחזור אליכם עם הצעה מסודרת.</p>
+      </div>
+      <form class="contact__form">
+        <label>
+          שם מלא
+          <input type="text" name="name" placeholder="השם שלכם" />
+        </label>
+        <label>
+          טלפון
+          <input type="tel" name="phone" placeholder="050-0000000" />
+        </label>
+        <label>
+          אימייל
+          <input type="email" name="email" placeholder="name@email.com" />
+        </label>
+        <label>
+          איך אוכל לעזור?
+          <textarea name="message" rows="4" placeholder="ספרו לי על הפרויקט"></textarea>
+        </label>
+        <button class="button button--primary" type="submit">שליחה</button>
+      </form>
+    </footer>
+  </body>
+</html>
