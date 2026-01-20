@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>שיראל פלד – עיצוב פנים והום סטיילינג</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="linktree">
+      <section class="profile">
+        <div class="profile__avatar" aria-hidden="true">שפ</div>
+        <h1>שיראל פלד</h1>
+        <p class="profile__subtitle">עיצוב פנים &amp; הום סטיילינג</p>
+        <p class="profile__headline">עיצוב חם, מזמין ומדויק לחיים שלכם.</p>
+        <div class="profile__chips">
+          <span>ליווי שיפוצים</span>
+          <span>הום סטיילינג</span>
+          <span>פגישות ייעוץ</span>
+        </div>
+      </section>
+
+      <section id="links" class="links">
+        <a class="link-card" href="#">
+          <span>לתיק עבודות נבחר</span>
+          <strong>פרויקטים אחרונים</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>הצצה לסטיילינג יומיומי</span>
+          <strong>אינסטגרם</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>אוספי צבעים וטקסטורות</span>
+          <strong>פינטרסט</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>בואו נדבר על פרויקט חדש</span>
+          <strong>פגישת היכרות</strong>
+        </a>
+        <a class="link-card link-card--highlight" href="#contact">
+          <span>פתיחת תהליך עיצוב אישי</span>
+          <strong>השאירו פרטים</strong>
+        </a>
+        <a class="link-card" href="#">
+          <span>מדריך קצר להתחלה חכמה</span>
+          <strong>הורדת צ'ק ליסט</strong>
+        </a>
+      </section>
+
+      <section id="about" class="about">
+        <h2>נעים להכיר</h2>
+        <p>
+          אני מלווה משפחות וזוגות בתהליכי עיצוב פנים והום סטיילינג עם דגש על
+          חום, נוחות ופונקציונליות. המטרה שלי היא להפוך את החלומות שלכם לבית
+          שנעים לחיות בו כל יום.
+        </p>
+      </section>
+
+      <section class="testimonials">
+        <h2>לקוחות מספרים</h2>
+        <div class="testimonials__grid">
+          <blockquote>
+            <p>"הבית קיבל אנרגיה חדשה, מדויקת ומזמינה."</p>
+            <cite>נועה, רמת השרון</cite>
+          </blockquote>
+          <blockquote>
+            <p>"שיראל ליוותה אותנו ברוגע ובטעם מדויק."</p>
+            <cite>איתי ולירון, גבעתיים</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <div>
+          <h2>בואו נדבר</h2>
+          <p>השאירו פרטים ואחזור אליכם עם הצעה מסודרת.</p>
+        </div>
+        <form
+          class="contact__form"
+          action="mailto:your@email.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label>
+            שם מלא
+            <input type="text" name="name" placeholder="השם שלכם" required />
+          </label>
+          <label>
+            טלפון
+            <input type="tel" name="phone" placeholder="050-0000000" required />
+          </label>
+          <label>
+            אימייל
+            <input type="email" name="email" placeholder="name@email.com" required />
+          </label>
+          <label>
+            איך אוכל לעזור?
+            <textarea name="message" rows="4" placeholder="ספרו לי על הפרויקט"></textarea>
+          </label>
+          <p class="contact__note">
+            החליפו את כתובת המייל בקוד כדי לקבל את הפניות ישירות לתיבה שלכם.
+          </p>
+          <button class="button button--primary" type="submit">שליחה</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
